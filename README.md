@@ -38,6 +38,3 @@ through to an interactive executive dashboard.
 3. Run all cells top to bottom
 ```
 
-5. Scroll down → **"Commit changes"** button → type:
-```
-Update README with project overview
