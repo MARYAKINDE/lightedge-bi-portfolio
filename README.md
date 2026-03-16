@@ -36,5 +36,3 @@ through to an interactive executive dashboard.
 1. Open [Snowflake Notebooks](https://docs.snowflake.com/en/user-guide/ui-snowsight/notebooks)
 2. Import `LightEdge_BI_Engineer_Project.ipynb`
 3. Run all cells top to bottom
-```
-
